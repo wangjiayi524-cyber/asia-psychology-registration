@@ -1,19 +1,118 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>亞洲大學心理系工作坊暨講座｜課程練習</title><style>
-:root{--ink:#17233c;--violet:#5b3fc4;--violet2:#8b5cf6;--soft:#f4f1ff;--line:#ded8f5;--ok:#16794f;--danger:#c62828}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;color:var(--ink);background:#faf9ff;line-height:1.6}.notice{background:#b91c1c;color:white;text-align:center;padding:11px 16px;font-weight:800}.notice a{color:white}.hero{background:linear-gradient(135deg,#23164f,#5b3fc4 60%,#8b5cf6);color:#fff;padding:64px 20px}.wrap{max-width:980px;margin:auto}.eyebrow{letter-spacing:.14em;text-transform:uppercase;opacity:.85;font-size:.82rem}.hero h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.12;margin:.6rem 0}.hero p{max-width:720px;font-size:1.08rem}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chip{background:#ffffff1f;border:1px solid #ffffff55;padding:7px 12px;border-radius:999px}.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;padding:42px 20px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 12px 35px #3f2a7b12}.event{border-left:5px solid var(--violet2);padding-left:18px;margin:18px 0}.event h3{margin:0}.meta{color:#544b6d}.speaker{font-weight:750}.form label{display:block;font-weight:700;margin:14px 0 6px}.form input,.form select,.form textarea{width:100%;padding:12px;border:1px solid #bcb4d8;border-radius:10px;font:inherit;background:#fff}.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid #ddd6fe;border-color:var(--violet)}.check{display:flex;gap:9px;align-items:flex-start;margin:16px 0}.check input{width:auto;margin-top:6px}.error{color:var(--danger);min-height:1.4em;font-size:.9rem}.success{display:none;background:#e8f7ef;color:var(--ok);border:1px solid #9ed5b9;padding:12px;border-radius:10px;margin-top:14px;font-weight:700}button{width:100%;border:0;border-radius:12px;padding:13px;background:var(--violet);color:#fff;font-weight:800;font-size:1rem;cursor:pointer}button:hover{background:#4930a7}.links a{color:var(--violet);font-weight:700}footer{text-align:center;padding:28px;color:#625b73} @media(max-width:760px){.hero{padding:42px 18px}.grid{grid-template-columns:1fr;padding:24px 14px}.card{padding:20px}}
-.success {
-  display: none;
-  margin-top: 14px;
-  padding: 12px;
-  border: 1px solid #9ed5b9;
-  border-radius: 10px;
-  background: #e8f7ef;
-  color: #16794f;
-  font-weight: 700;
-}</style></head><body><div class="notice">僅供課程練習使用，非活動正式報名網頁｜<a href="https://oia.asia.edu.tw/p/406-1008-18410,r80.php?Lang=zh-tw" target="_blank" rel="noopener">查看原公告</a></div><header class="hero"><div class="wrap"><div class="eyebrow">Asia University · Department of Psychology</div><h1>心理系專題式工作坊<br>暨學術研討講座</h1><p>邀請印尼 Universitas Airlangga 心理學專家，分享運動心理學、個人成長與心理健康研究。兩場活動皆以英文進行。</p><div class="chips"><span class="chip">2026/11/20 工作坊</span><span class="chip">2026/11/24 學術講座</span><span class="chip">全程英文</span></div></div></header><main class="wrap grid"><section class="card"><h2>活動資訊</h2><div class="event"><h3>Beyond Winning</h3><div class="meta">2026/11/20（五）09:00–12:00、13:00–15:00｜M520</div><p class="speaker">Afif Kurniawan, S.Psi., M.Psi., Psikolog</p><p>從運動心理學探討超越勝負的個人成長與心理發展。</p></div><div class="event"><h3>Interdependent Mental Health Paradigm</h3><div class="meta">2026/11/24（二）15:10–17:00｜M014</div><p class="speaker">Prof. Dr. Cholichul Hadi</p><p>聚焦理論基礎、神經生物機制，以及文化與臨床意涵。</p></div><div class="links"><p><strong>主辦單位：</strong>亞洲大學心理學系</p><p><a href="https://oia.asia.edu.tw/p/406-1008-18410,r80.php?Lang=zh-tw" target="_blank" rel="noopener">閱讀原活動公告 ↗</a></p><p><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8%E5%BF%83%E7%90%86%E7%B3%BB%E5%B0%88%E9%A1%8C%E5%BC%8F%E5%B7%A5%E4%BD%9C%E5%9D%8A&dates=20261120T010000Z/20261120T070000Z&location=M520" target="_blank" rel="noopener">加入 Google 行事曆 ＋</a></p></div></section><section class="card"><h2>練習報名表</h2><form id="form" class="form" novalidate><label for="name">姓名 *</label><input id="name" name="name" autocomplete="name"><div id="nameErr" class="error"></div><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"><div id="emailErr" class="error"></div><label for="role">身分 *</label><select id="role" name="role"><option value="">請選擇</option><option>學生</option><option>教職員</option><option>校外人士</option></select><div id="roleErr" class="error"></div><label for="question">想詢問講者的問題</label><textarea id="question" name="question" rows="3" maxlength="300"></textarea><label class="check"><input id="consent" type="checkbox"><span>我同意本練習網站依說明蒐集以上資料，僅供作業測試使用。*</span></label><div id="consentErr" class="error"></div><button type="submit">送出練習報名</button><div id="success" class="success" role="status">報名成功！資料已送出，感謝你的填寫。</div></form></section></main><footer>網頁負責人：王家儀｜課程作業 2-A</footer><script>
-const SCRIPT_URL='https://script.google.com/macros/s/AKfycby7LL_AinnFi2XhlIR7KCVPWx0OSBWqb3PiRMnJmqds_NZlkLzkbnsScr4RnQd9YAzOzg/exec';='Phttps://script.google.com/macros/s/AKfycbxzjzF_gWtgP69vMxtvNtrZ_mHT91RHoDyF7sK1-xz33aoa9Os7IKyKJzUC4UgKuqJPpw/exec';const $=id=>document.getElementById(id);$('form').addEventListener('submit',async e=>{e.preventDefault();['nameErr','emailErr','roleErr','consentErr'].forEach(id=>$(id).textContent='');$('success').style.display='none';let ok=true;if(!$('name').value.trim()){ $('nameErr').textContent='請輸入姓名';ok=false }if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('email').value.trim())){$('emailErr').textContent='請輸入正確的 Email 格式';ok=false}if(!$('role').value){$('roleErr').textContent='請選擇身分';ok=false}if(!$('consent').checked){$('consentErr').textContent='送出前必須勾選個資同意';ok=false}if(!ok)return;const data={name:$('name').value.trim(),email:$('email').value.trim(),role:$('role').value,question:$('question').value.trim()};try{if(SCRIPT_URL.startsWith('PASTE_')){await new Promise(r=>setTimeout(r,350));}else{await fetch(SCRIPT_URL, {
-  method: 'POST',
-  mode: 'no-cors',
-  body: JSON.stringify(data)
-});
-ㄒ(SCRIPT_URL,{method:'POST',body:JSON.stringify(data)});}e.target.reset();$('success').style.display='block';}catch(err){$('consentErr').textContent='送出失敗，請稍後再試。';}});
-</script></body></html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>亞洲大學心理系工作坊暨講座</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Noto Sans TC", sans-serif;
+      color: #17233c;
+      background: #faf9ff;
+      line-height: 1.6;
+    }
+
+    .notice {
+      padding: 12px 16px;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      background: #b91c1c;
+    }
+
+    .notice a {
+      color: white;
+    }
+
+    .hero {
+      padding: 64px 20px;
+      color: white;
+      background: linear-gradient(
+        135deg,
+        #23164f,
+        #5b3fc4 60%,
+        #8b5cf6
+      );
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 980px;
+      margin: auto;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+      opacity: 0.85;
+    }
+
+    .hero h1 {
+      margin: 12px 0;
+      font-size: 48px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      max-width: 720px;
+      font-size: 18px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      padding: 7px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      padding: 42px 20px;
+    }
+
+    .card {
+      padding: 26px;
+      border: 1px solid #ded8f5;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 12px 35px rgba(63, 42, 123, 0.08);
+    }
+
+    .event {
+      margin: 20px 0;
+      padding-left: 18px;
+      border-left: 5px solid #8b5cf6;
+    }
+
+    .event h3 {
+      margin: 0;
+    }
+
+    .meta {
+      color: #544b6d;
+    }
+
+    .speaker {
+      font-weight: bold;
+    }
+
+    .links a {
+      color: #5b3fc4;
+      font-weight: bold;
+ 
